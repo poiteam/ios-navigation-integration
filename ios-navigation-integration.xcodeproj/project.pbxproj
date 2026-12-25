@@ -380,7 +380,7 @@
 			repositoryURL = "https://github.com/poiteam/ios-navigation-pod.git";
 			requirement = {
 				kind = exactVersion;
-				version = 7.3.2;
+				version = 7.3.6;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
